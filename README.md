@@ -9,7 +9,8 @@ Hands-on Active Directory IAM lab using VirtualBox, Windows Server and Windows 1
 
 - <b>Windows Server 2019 and Windows 10</b>
 
-## Program walk-through:
+## Program Walk-Through:
+
 
 <p align="center">
 Launch the utility: <br/>
